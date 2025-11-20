@@ -1,4 +1,4 @@
-# Demystifying Legal Documents Using Agentic AI  
+# Demystifying Legal Documents Using GEN AI  
 *A domain-focused AI system that simplifies, explains, and answers questions about legal documents.*
 
 ---
