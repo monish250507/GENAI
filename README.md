@@ -155,3 +155,7 @@ The core Minimum Viable Product includes:
 - Document versioning & audit logs  
 
 ---
+
+## Architecture Diagram
+<img width="1536" height="1024" alt="ChatGPT Image Nov 23, 2025, 09_27_26 AM" src="https://github.com/user-attachments/assets/6f68ae86-7b09-48cf-8bf0-bde6efe7da20" />
+
